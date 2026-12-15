@@ -1,6 +1,5 @@
 - 👋 Hi, I’m Ludwig | @Ludwilton 
-- 🌱 I recently graduated in AI & Machine Learning from ITHS, Gothenburg and I'm looking for my next adventure as an ML/Software Engineer.
-- 👨‍💻 I'm a musician, film nerd, camera guy, tech enthusiast, ex pro mmo-gamer and a sponge in the depths of wikipedia & youtube science essays.
+- 👨‍💻 I'm a musician, film & camera nerd, tech enthusiast, gamer and a sponge in the depths of wikipedia & youtube science essays.
 
 
 
