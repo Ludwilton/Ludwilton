@@ -4,7 +4,7 @@
 
 
 
-##### _You will only find_ **_public_** _personal projects and school stuff here_
+##### _You will only find_ **_public_** _personal projects and school stuff here, i typically don't make something public unless it's a finished project_
 
 <!---
 Ludwilton/Ludwilton is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
